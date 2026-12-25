@@ -44,7 +44,7 @@ Manual functional testing with positive and negative test cases.
 
 ## 6. Test Environment
 - **Browser:** Google Chrome
-- **Operating system:** (write yours here)
+- **Operating system:** Windows
 
 ## 7. Entry Criteria
 - The demo site is accessible.
