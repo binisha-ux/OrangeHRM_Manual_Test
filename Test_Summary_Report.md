@@ -12,17 +12,17 @@ Manual testing was performed on the OrangeHRM demo application,
 |---|---|
 | Test scenarios | 26 |
 | Total test cases | 32 |
-| Passed | [ 29  ] |
-| Failed | [ 3 ] |
+| Passed | 29  |
+| Failed |  3  |
 
 
 ## Defects
 | Severity | Count |
 |---|---|
-| Critical | [ 0 ] |
-| High | [ 0 ] |
-| Medium | [ 1 ] |
-| Low | [ 2 ] |
+| Critical |  0  |
+| High |  0  |
+| Medium |  1  |
+| Low |  2  |
 
 ## Key findings
 -  Add User accepts a numbers-only username.
