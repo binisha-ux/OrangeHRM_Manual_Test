@@ -30,7 +30,7 @@ Smoke, functional, negative and security (basic input checks).
 | [Test_Scenario_OrangeHRM.xlsx](Test_Scenario_OrangeHRM.xlsx) | Test scenarios with type and priority |
 | [Test_Case_OrangeHRM.xlsx](Test_Case_OrangeHRM.xlsx) | Test cases with steps and results |
 | [RTM_OrangeHRM.xlsx](RTM_OrangeHRM.xlsx) | Requirement Traceability Matrix |
-| [Bug_Report_OrangeHRM.xlsx](Bug_Report_OrangeHRM.xlsx) | Defects found |
+| [Jira_BugReport](Jira_BugReport) | Defects found |
 | [Test_Summary_Report.md](Test_Summary_Report.md) | Results and conclusion |
 
 ## Note
